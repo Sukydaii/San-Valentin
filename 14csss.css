@@ -11,6 +11,7 @@ html{
     padding: 1%;
     text-align: center;
     font-size: larger; 
+    border-radius: 5%;
 }
 audio{
     filter: invert(100%) hue-rotate(180deg) brightness(1.5);
@@ -20,11 +21,10 @@ audio{
 .uri{
     width: 600px;
     height: auto;
-}
-img{
     border: 10px solid rgb(0, 0, 0);
+    
 }
-img:hover{
+.uri:hover{
     transform: scale(1.05);
     box-shadow: 0px 10px 20px rgb(163, 122, 0);
     transition: transform 400ms ease;
@@ -53,9 +53,71 @@ img:hover{
     text-align: center;
     font-style: italic;
     font-family: 'Times New Roman', Times, serif;
+    border-radius: 10%;
 }
 .lapabras:hover{
     transform: scale(1.03);
     transition: transform 400ms ease;
     box-shadow: 0px 10px 20px rgb(0, 0, 0); 
 }
+.corazon{
+    position: absolute;
+    top: -50px; 
+    font-size: 2rem;
+    user-select: none;
+    animation: caer 6s linear infinite;
+}
+.lawea2{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(26, 0, 35, 0.6);
+    width: 26%;
+    height: 290px;
+    padding: 2%;
+    text-align: center;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+    border-radius: 10%;
+}
+.lawea2:hover{
+    transform: scale(1.03);
+    transition: transform 400ms ease;
+    box-shadow: 0px 10px 20px rgb(0, 0, 0); 
+}
+.ayo {
+    transition: transform 1s ease;
+}
+.ayo:hover {
+    transform: rotate(360deg); 
+}
+@keyframes caer {
+    0% {
+        /* Empieza arriba (0) y sin rotación */
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1; /* Aparece rápido al empezar a caer */
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        /* 3. Baja el 110% de la altura de la pantalla */
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0; /* Se desvanece al tocar el "suelo" */
+    }
+}
+.corazon:nth-child(1) { left: 5%;  animation-duration: 5s; animation-delay: 0s; }
+.corazon:nth-child(2) { left: 15%; animation-duration: 8s; animation-delay: 2s; }
+.corazon:nth-child(3) { left: 25%; animation-duration: 6s; animation-delay: 1s; }
+.corazon:nth-child(4) { left: 45%; animation-duration: 9s; animation-delay: 3s; }
+.corazon:nth-child(5) { left: 60%; animation-duration: 7s; animation-delay: 0s; }
+.corazon:nth-child(6) { left: 75%; animation-duration: 5s; animation-delay: 4s; }
+.corazon:nth-child(7) { left: 85%; animation-duration: 8s; animation-delay: 1s; }
+.corazon:nth-child(8) { left: 95%; animation-duration: 6s; animation-delay: 2s; }
